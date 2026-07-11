@@ -4,6 +4,14 @@
 
 当前版本定位是稳定 MVP：先把“资料进入系统、自动清洗、自动入库、可检索”这条主线跑通。LLM 摘要、向量数据库、RAG、多智能体调度属于后续增强，不在第一版里强行引入。
 
+## Demo
+
+![Auto Knowledge Base workflow overview](docs/assets/workflow-overview.png)
+
+![Terminal ingest and search demo](docs/assets/terminal-ingest.png)
+
+![Generated Obsidian note preview](docs/assets/generated-note.png)
+
 ## 核心能力
 
 - 本地文件导入：支持 Markdown、TXT、HTML、CSV、JSON、YAML、RTF、DOCX
