@@ -1,0 +1,51 @@
+{
+  "paths": {
+    "inbox": "inbox",
+    "vault": "vault",
+    "state": "state",
+    "archive": "archive",
+    "logs": "logs"
+  },
+  "vault_dirs": [
+    "00_Inbox",
+    "01_Literature",
+    "02_Notes",
+    "03_Concepts",
+    "04_Projects",
+    "05_Resources",
+    "99_Archive"
+  ],
+  "processing": {
+    "min_text_chars": 20,
+    "max_summary_sentences": 5,
+    "max_summary_chars": 900,
+    "keyword_count": 8,
+    "store_full_text_in_index": true
+  },
+  "routing": {
+    "mode": "inbox_first",
+    "default_dir": "00_Inbox",
+    "rules": [
+      {
+        "target": "04_Projects",
+        "terms": ["项目", "计划", "需求", "里程碑", "任务", "roadmap", "project"]
+      },
+      {
+        "target": "03_Concepts",
+        "terms": ["概念", "定义", "原理", "是什么", "framework", "pattern"]
+      },
+      {
+        "target": "01_Literature",
+        "terms": ["论文", "报告", "白皮书", "研究", "paper", "report"]
+      },
+      {
+        "target": "05_Resources",
+        "terms": ["工具", "资源", "链接", "网址", "api", "tool"]
+      }
+    ]
+  },
+  "source_archive": {
+    "enabled": true,
+    "dir": "archive/sources"
+  }
+}

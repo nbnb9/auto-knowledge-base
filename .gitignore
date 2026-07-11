@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime data
+state/*
+logs/*
+archive/*
+archive/sources/*
+vault/**/*.md
+inbox/*
+
+# Keep structure placeholders
+!state/.gitkeep
+!logs/.gitkeep
+!archive/.gitkeep
+!archive/sources/
+!archive/sources/.gitkeep
+!vault/**/
+!vault/**/.gitkeep
+!inbox/.gitkeep
+!inbox/example-codex-obsidian.md
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local secrets
+.env
+*.local
